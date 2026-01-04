@@ -1,0 +1,9 @@
+GET http://localhost:3000/photos
+
+### Get photos by album
+GET http://localhost:3000/photos?albumId=5
+
+###
+
+### Get single photo
+GET http://localhost:3000/photos/1
